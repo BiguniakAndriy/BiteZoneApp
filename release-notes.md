@@ -5,6 +5,17 @@ Welcome to BiteZone!
 BiteZone helps you track your fishing sessions and organize your favorite waters and locations.
 
 
+## 1.0.0
+
+- Added iCloud sync support.
+- Added support for visual themes.
+- Implemented deduplication and orphan file cleanup.
+- Introduced Premium subscriptions.
+- Improved UI and animations throughout the app.
+- Performed major architectural improvements.
+- General stability and internal improvements.
+
+
 ## Version 0.5.6
 - fixed persisting app settings
 - fixed views redrawing on language change
