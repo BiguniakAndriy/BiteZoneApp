@@ -4,7 +4,6 @@
 **Developer:** Andriy Biguniak  
 **Support Email:** biguniakdev@gmail.com  
 
-
 ---
 
 ## 1. Acceptance of Terms
