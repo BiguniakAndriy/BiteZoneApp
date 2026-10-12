@@ -94,12 +94,12 @@ We may update these Terms from time to time. The "Last updated" date shows the l
 
 ## 13. Governing Law
 
-[TO CONFIRM: governing law and jurisdiction — e.g. the laws of the developer's country of residence — without limiting mandatory consumer-protection rights of your country of residence.]
+These Terms are governed by the laws of Ukraine, without regard to its conflict-of-law rules. This does not deprive you of the mandatory consumer-protection rights of the country where you live, and nothing in these Terms limits your right to bring a claim before the courts of your country of residence where the law gives you that right.
+
+Purchases, billing and refunds for subscriptions are governed by Apple's terms. Before starting any formal dispute, please contact us at the support e-mail below so we can try to resolve it informally.
 
 ---
 
 ## 14. Contact
 
 Questions about these Terms: **biguniakdev@gmail.com**
-
-
