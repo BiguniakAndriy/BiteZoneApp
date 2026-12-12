@@ -3,6 +3,7 @@
 **App Name:** BiteZone  
 **Developer:** Andriy Biguniak  
 **Support Email:** biguniakdev@gmail.com  
+**Last updated:** 12 December 2026  
 
 ---
 
@@ -22,13 +23,14 @@ We grant you a personal, non-exclusive, non-transferable, revocable license to u
 
 ## 3. Premium Subscription
 
-- BiteZone offers an optional auto-renewing subscription ("Premium") that unlocks additional features (such as iCloud sync, multiple timers, sector map and additional themes). Available plans, lengths and prices are shown in the App before you subscribe.
+- BiteZone offers an optional auto-renewing subscription ("Premium") that unlocks additional features (such as unlimited waters and locations, iCloud sync, multiple timers, saving sector maps and additional themes). Available plans, lengths and prices are shown in the App before you subscribe.
 - Payment is charged to your Apple ID account at confirmation of purchase.
 - The subscription renews automatically unless it is cancelled at least 24 hours before the end of the current period. Your account is charged for renewal within 24 hours before the end of the current period, at the price of the selected plan.
 - You can manage or cancel your subscription at any time in iOS Settings → [your name] → Subscriptions. Deleting the App does not cancel the subscription.
 - If a free trial or introductory offer is offered, any unused portion is forfeited when you purchase a subscription, where applicable.
 - Refunds are handled by Apple under its policies (https://support.apple.com/en-us/118223); the developer cannot issue refunds for App Store purchases.
-- If Premium ends, features that require it stop being available. Your data stays on your device; iCloud sync stops.
+- If Premium ends, features that require it stop being available. Your data stays on your device; iCloud sync stops. Waters and locations above the free limits are kept; only creating new ones is limited.
+- Some features can be tried without Premium. For example, you can use the sector map freely, but changes to it are saved only with an active Premium subscription; unsaved changes are lost when you leave the screen without subscribing.
 - "Restore Purchases" in the App re-applies an existing subscription on a new device or after reinstalling.
 
 ---

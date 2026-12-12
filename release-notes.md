@@ -11,6 +11,9 @@ BiteZone helps you track your fishing sessions and organize your favorite waters
 - Added support for visual themes.
 - Implemented deduplication and orphan file cleanup.
 - Introduced Premium subscriptions.
+- Free plan: up to 5 waters and 2 locations per water. Premium removes these limits and adds iCloud sync, multiple timers, saving sector maps and custom themes.
+- New sector map for your fishing locations: anyone can try it and place markers; saving the map requires Premium.
+- Restore purchases from the subscription screen.
 - Improved UI and animations throughout the app.
 - Performed major architectural improvements.
 - General stability and internal improvements.

@@ -3,13 +3,13 @@
 **App Name:** BiteZone  
 **Developer:** Andriy Biguniak  
 **Support Email:** biguniakdev@gmail.com  
-**Last updated:** 12 October 2026  
+**Last updated:** 12 December 2026  
 
 ---
 
 ## 1. Summary
 
-BiteZone is a personal fishing journal. It has **no accounts, no ads, no analytics and no tracking**. The information you create stays on your device (and, only if you subscribe to Premium and turn it on, in your own private iCloud). The developer does not receive or have access to it.
+BiteZone is a personal fishing journal. It has **no accounts, no ads, no analytics and no tracking**. The information you create stays on your device (and, only while Premium is active and iCloud is enabled on your device, in your own private iCloud). The developer does not receive or have access to it.
 
 ---
 
@@ -27,16 +27,19 @@ BiteZone Premium is an optional auto-renewing subscription.
 - To manage subscription status we use **RevenueCat** (a third-party service). RevenueCat receives purchase and transaction information (such as the purchased product, purchase and expiry dates, and the App Store receipt) together with a randomly generated anonymous App User ID, and basic technical information such as app version, device type and country/storefront. RevenueCat does not receive your name, e-mail, photos, notes or locations. See RevenueCat's privacy policy: https://www.revenuecat.com/privacy
 
 ### 2.4 iCloud sync (Premium)
-When Premium is active, your data is synchronized between your own devices using Apple's iCloud (CloudKit). The data is stored in **your private iCloud account**, governed by Apple's terms and privacy policy. The developer cannot access it.
+When Premium is active, your data is synchronized automatically between your own devices using Apple's iCloud (CloudKit); there is no separate switch in the app. You can turn iCloud off for BiteZone in iOS Settings. The data is stored in **your private iCloud account**, governed by Apple's terms and privacy policy. The developer cannot access it.
 
 ### 2.5 Donation links
 The Settings screen may contain links to external donation pages (e.g. PayPal, Monobank). They open in your browser. Donations are handled entirely by those providers under their own policies; BiteZone does not process or receive donation data.
+
+### 2.6 Contacting us
+If you write to the support e-mail, we receive your e-mail address and message and use them only to reply to you.
 
 ---
 
 ## 3. What We Do Not Do
 
-- We do not collect your name, e-mail, phone number or login credentials.
+- We do not collect your name, e-mail, phone number or login credentials (except an e-mail you send us yourself, see 2.6).
 - We do not use advertising, analytics, tracking or profiling tools, and we do not use cookies.
 - We do not sell your data and do not share it for advertising.
 
@@ -54,7 +57,7 @@ Data stored in the app is used only on your device to:
 ## 5. Data Sharing
 
 We do not share your data with third parties, except the service providers that are necessary to run the subscription:
-- **Apple** (App Store payments, iCloud);
+- **Apple** (App Store payments, iCloud, Maps);
 - **RevenueCat** (subscription status, see 2.3).
 
 ---
